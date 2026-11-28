@@ -1,0 +1,6 @@
+{
+  "appId": "com.englishalivetutor.studentpro",
+  "appName": "English Alive Tutor Pro",
+  "webDir": "www",
+  "ios": { "contentInset": "always" }
+}
