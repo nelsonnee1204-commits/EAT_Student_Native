@@ -18,7 +18,7 @@ git -C "$source_repo" archive "$sha" | tar -x -C "$build_dir"
   cd "$build_dir"
   npm exec --yes --package=bun@1.4.5 -- bun install --frozen-lockfile
   VITE_EAT_TARGET=native-student VITE_EAT_API_BASE_URL=https://ihotelcloud.cn/eat \
-    VITE_EAT_AUTH_UID=student.local npm run build
+    VITE_EAT_AUTH_UID=student.local VITE_EAT_TRAINING_USE_MAIN_BACKEND=true npm run build
 )
 test -s "$build_dir/dist/index.html"
 cp "$lock" "$build_dir/dist/native-build.json"
